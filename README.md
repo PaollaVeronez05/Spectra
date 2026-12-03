@@ -510,7 +510,7 @@ ANALISAR → DETECTAR → PONTUAR → VISUALIZAR → ANALISAR NOVAMENTE
    
 ### Prévia — Tela de Análise
 <!-- Substitua o caminho abaixo pela imagem da tela de análise -->
-<img width="800" alt="Tela de análise de segurança" src="img/sprint3-analise.png" />
+<img width="800" alt="Tela de análise de segurança" src="img/analise.png" />
 
 ---
 ## Gráficos e Alertas
@@ -526,12 +526,12 @@ Os resultados das análises são apresentados de forma visual, por meio de:
 ### Prévia — Dashboard de Resultados
 
 <!-- Substitua o caminho abaixo pela imagem do dashboard -->
-<img width="800" alt="Dashboard com gráficos e alertas" src="img/sprint3-dashboard.png" />
+<img width="800" alt="Dashboard com gráficos e alertas" src="img/dashboard.png" />
 
 ### Prévia — Alertas de Segurança
 
 <!-- Substitua o caminho abaixo pela imagem dos alertas -->
-<img width="800" alt="Alertas de segurança" src="img/sprint3-alertas.png" />
+<img width="800" alt="Alertas de segurança" src="img/alerta.png" />
 
 ---
 ## Blog de Estudo e Curiosidades
@@ -540,7 +540,7 @@ O blog foi desenvolvido para que o usuário possa estudar e aprender mais sobre 
 
 ### Prévia — Página do Blog
 <!-- Substitua o caminho abaixo pela imagem do blog -->
-<img width="800" alt="Página do blog" src="img/sprint3-blog.png" />
+<img width="800" alt="Página do blog" src="img/blog.png" />
 
 ---
 ## Chatbot
@@ -549,18 +549,7 @@ O chatbot foi implementado para auxiliar o usuário na plataforma, esclarecendo 
 
 ### Prévia — Chatbot
 <!-- Substitua o caminho abaixo pela imagem do chatbot -->
-<img width="400" alt="Chatbot da Spectra" src="img/sprint3-chatbot.png" />
-
----
-## Telas do Site
-
-### Tela Principal — Computador
-<!-- Substitua o caminho abaixo pela imagem da tela principal no computador -->
-<img width="800" alt="Tela principal no computador" src="img/sprint3-home-desktop.png" />
-
-### Tela Principal — Celular
-<!-- Substitua o caminho abaixo pela imagem da tela principal no celular -->
-<img width="260" alt="Tela principal no celular" src="img/sprint3-home-mobile.png" />
+<img width="400" alt="Chatbot da Spectra" src="img/chat.png" />
 
 ---
 ## Testes de Software
